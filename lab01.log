@@ -1,0 +1,22 @@
+LTspice 24.1.10 for Windows
+Circuit: E:\LIC LAB\lab01.net
+Start Time: Fri Feb 20 11:08:27 2026
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+.step rl=30000
+.step rl=60000
+.step rl=100000
+Total elapsed time: 0.253 seconds.
+
+Files loaded:
+E:\LIC LAB\lab01.net
+C:\Users\crylu\AppData\Local\LTspice\lib\cmp\standard.mos
+E:\LIC LAB\tsmc018.lib.txt
+
